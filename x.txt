@@ -1,2 +1,4 @@
+This new first line.
+This new second line.
 This is x file.
-This is new line.
+//This is new line.
